@@ -1,0 +1,145 @@
+:root {
+  --teal-500: hsl(179, 62%, 43%);
+  --green-400: hsl(71, 73%, 54%);
+  --teal-100: hsl(204, 43%, 93%);
+  --gray-500: hsl(218, 22%, 67%);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: var(--gray-500);
+    font-family: "Karla", sans-serif;
+    font-size: 16px;
+}
+
+.container {
+    max-width: 800px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.contai-upper {
+    padding: 50px 40px 50px 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.first {
+    color: var(--teal-500);
+    font-size: 28px;
+}
+
+.second {
+    color: var(--green-400);
+    margin-top: 25px;
+    font-size: 21px;
+}
+
+.third {
+    color: var(--gray-500);
+    font-weight: 600;
+    margin-top: 20px;
+    font-size: 18px;
+    max-width: 650px;
+}
+
+.contai-under {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.under-left {
+    background: var(--teal-500);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.under-right {
+    background-color: hsl(179, 47%, 52%);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.under-right ul {
+    list-style-type: none; 
+    line-height: 1.5;
+    opacity: 0.5; 
+    font-size: 16px; 
+}
+
+.monthly {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.whyus {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.cost {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.dollar {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.per-month {
+    opacity: 0.5;
+}
+
+.discount {
+    opacity: 0.8;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+button {
+    padding: 15px;
+    background: var(--green-400);
+    border: none;
+    border-radius: 5px;
+    max-width: 270px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1); 
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.attribution {
+    margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+    .contai-under {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        max-width: 375px; 
+        border-radius: 0;
+    }
+}
